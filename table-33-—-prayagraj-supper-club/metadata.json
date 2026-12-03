@@ -1,0 +1,6 @@
+{
+  "name": "Table 33 — Prayagraj Supper Club",
+  "description": "An intimate, chef-led supper club and small-batch bakehouse in Prayagraj by Chef Utkarsh. Reserve seasonal multi-course dinners, themed events, and artisanal pre-orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
